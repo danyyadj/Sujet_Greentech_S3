@@ -1,2 +1,30 @@
 # Sujet_Greentech_S3
 Projet Power BI - Greentech - S3
+
+# Projet Greentech – Power BI
+
+## Présentation du projet
+
+.......
+
+## Objectifs du projet
+
+- .....
+- .....
+- .....
+- .....
+## Contenu du repository
+
+- **Fichier Power BI (.pbix)** : .....
+- **Données sources** : .....
+- **Livrables** : .....
+
+## Outils utilisés
+
+- Microsoft Power BI
+- Excel 
+- GitHub
+
+## Auteurs
+
+Projet réalisé par Yael ,Maissa et data dans le cadre du BUT Science des Données 
