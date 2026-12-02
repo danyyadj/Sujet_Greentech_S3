@@ -27,4 +27,4 @@ Projet Power BI - Greentech - S3
 
 ## Auteurs
 
-Projet réalisé par Yael ,Maissa et data dans le cadre du BUT Science des Données 
+Projet réalisé par Yaël, Maissa et Danya dans le cadre du BUT Science des Données 
