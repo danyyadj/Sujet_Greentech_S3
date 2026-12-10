@@ -17,6 +17,7 @@ Projet Power BI - Greentech - S3
 
 - **Fichier Power BI (.pbix)** : PBI_REPORTING_PACAAURA.pbix
 - **Données sources** : .....
+- **Documentation Technique** : Fiche_technique_PowerBI_DPE.docx
 - **Livrables** : .....
 
 ## Outils utilisés
