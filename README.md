@@ -38,9 +38,9 @@ Il permet d’explorer leurs caractéristiques, leur consommation d’énergie e
 - **Power BI Desktop et Power Query** pour préparer les données et créer le rapport interactif
 - **Excel** pour consulter et contrôler les fichiers sources
 - **GitHub et Git LFS** pour partager le rapport, les données sources et la documentation
-- **Canva** (maquette)
-- **CapCut** (montage vidéo)
-
+- **Canva** pour créer la maquette du rapport avant de le construire dans Power BI
+- **CapCut** pour monter la vidéo de démonstration et y ajouter les sous-titres
+- **IA générative** pour la voix off de la vidéo et l'animation dessinée de l'introduction
 
 ## Auteurs
 
