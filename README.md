@@ -29,6 +29,8 @@ Il permet d’explorer leurs caractéristiques, leur consommation d’énergie e
   - `v_commune_2026.csv` — référentiel des communes
 - **Documentation technique** — [Fiche technique Power BI](Fiche_technique_PowerBI_DPE.docx)
 - **Documentation fonctionnelle** — [Fiche fonctionnelle Power BI](Fiche_fonctionnelle_PowerBI_DPE.docx)
+- **Maquette du rapport (Canva)** : https://canva.link/49p8e0qd5zf8kqw
+- **Vidéo de démonstration (YouTube)** : https://youtu.be/J5dCcqz5DZY
 
 
 ## Outils utilisés
@@ -36,6 +38,9 @@ Il permet d’explorer leurs caractéristiques, leur consommation d’énergie e
 - **Power BI Desktop et Power Query** pour préparer les données et créer le rapport interactif
 - **Excel** pour consulter et contrôler les fichiers sources
 - **GitHub et Git LFS** pour partager le rapport, les données sources et la documentation
+- **Canva** (maquette)
+- **CapCut** (montage vidéo)
+
 
 ## Auteurs
 
